@@ -30,7 +30,6 @@ def search_range(nums, target):
 
     return (first, last)
 
-
 nums = [5, 7, 7, 8, 8, 8, 10]
 
 print(search_range(nums, 8))
