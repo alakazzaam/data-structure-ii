@@ -24,10 +24,4 @@ def dfs_walk(src):
 print("DFS order from A:", " ".join(dfs_walk("A")))
 print("DFS order from G:", " ".join(dfs_walk("G")))
 print()
- 
 
-roads = [("A", "B", 4), ("A", "C", 2), ("B", "C", 1), ("B", "D", 5),
-         ("C", "D", 8), ("C", "E", 10), ("D", "E", 2), ("D", "F", 6),
-         ("E", "F", 3)]
-INF = 10 ** 9
-names = "ABCDEF"
